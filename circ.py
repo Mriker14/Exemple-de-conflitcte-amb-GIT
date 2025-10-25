@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
- 
+ #
 # Arxiu circ.py : càlcul perímetre d'una circumferència
  
 radi = input("Radi de la circumferència? ")
